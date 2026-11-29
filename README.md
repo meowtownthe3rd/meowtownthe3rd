@@ -1,3 +1,10 @@
+<!--Text Above Cake-->
+
+<p><strong>important</strong></p>
+
+<h3>GitHub is still in the making! make sure to come back soon after a few months or days.</h3>
+
+  
 <div align="center">
   <!-- Top Banner (Cake) -->
   <img src="https://files.catbox.moe/gh63v6.png" alt="Top Banner" width="100%" />
@@ -9,7 +16,7 @@
 <h3> hello! please read this first, my strawpage is light colored and has a lot of GIFs which could possibly cause motion sickness or epilepsy. this is a warning for those who have sensitive eyes and 
 those who cannot handle Bright lights And Moving. </h3>
 
-<p> Reading Strawpage isnt necessary! but if you want to know more about me we can be friends! just please tell me your age first, I do not want to be friends with people under 11 Years Old. </p>
+<sub> Reading Strawpage isnt necessary! but if you want to know more about me we can be friends! just please tell me your age first, I do not want to be friends with people younger then me. VERY younger then me. please read DNI list. </sub>
 
 
   <!-- Middle Icons (Medium Size & No Blue Dots) -->
