@@ -1,6 +1,6 @@
 <!--Text Above Cake-->
 
-$\color{#FFC0DC}{\textbf{Hey!:}}$
+$\color{#FFC0DC}{\textbf{Hey!}}$
 
 
   
@@ -27,7 +27,7 @@ those who cannot handle Bright lights And Moving. </h3>
 
 <p> DNI list : Darkshippers & Proshippers, Those "😭💢" people, N*zis, Transphobes & Homophobes, Racists & Xenophobics, people under 11 Years old (except for when I interact first or if your a friend of mine!), Forsaken Supporters/Those who still play it, People in cults, And Nsfw/Fetish/Kink artists. </p>
 
-$\color{#FFC0DC}{\textbf{ ૮꒰◞ ˕ ◟ ྀི꒱ა:}}$
+$\color{#FFC0DC}{\textbf{ ૮꒰◞ ˕ ◟ ྀི꒱ა}}$
 
   <br /><br />
 
