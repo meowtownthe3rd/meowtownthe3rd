@@ -1,6 +1,6 @@
 <!--Text Above Cake-->
 
-$\color{#ffebf2}{\textbf{Hey!:}}$
+$\color{#FFC0DC}{\textbf{Hey!:}}$
 
 
   
@@ -11,7 +11,7 @@ $\color{#ffebf2}{\textbf{Hey!:}}$
   <br /><br />
   
 <!--Text Above Icons-->
-<h3> ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔◜≽(•⩊ •マ≼  </h3>
+$\color{#FFC0DC}{\textbf{⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔◜≽(•⩊ •マ≼}}$
 <h3> hello! please read this first, my strawpage is light colored and has a lot of GIFs which could possibly cause motion sickness or epilepsy. this is a warning for those who have sensitive eyes and 
 those who cannot handle Bright lights And Moving. </h3>
 
@@ -27,7 +27,7 @@ those who cannot handle Bright lights And Moving. </h3>
 
 <p> DNI list : Darkshippers & Proshippers, Those "😭💢" people, N*zis, Transphobes & Homophobes, Racists & Xenophobics, people under 11 Years old (except for when I interact first or if your a friend of mine!), Forsaken Supporters/Those who still play it, People in cults, And Nsfw/Fetish/Kink artists. </p>
 
-<h3> ૮꒰◞ ˕ ◟ ྀི꒱ა </h3>
+$\color{#FFC0DC}{\textbf{ ૮꒰◞ ˕ ◟ ྀི꒱ა:}}$
 
   <br /><br />
 
